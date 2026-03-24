@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Dai  
+This is my repository hub. Feel free to explore and contact me!
 
-<!--
-**Quang-Dai-Ha/Quang-Dai-Ha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## My projects
+- **BANKING CUSTOMER SEGMENTATION & REVENUE OPPORTUNITY ANALYSIS**
+  👉 [Link](https://github.com/Quang-Dai-Ha/vpbank-segmentation-revenue-opportunity)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **MOMO MOVIE REVIEW SENTIMENT ANALYSIS**
+  👉 [Link](https://github.com/Quang-Dai-Ha/momo-reviews-sentiment-analysis)
+
+- **DATABASE DESGIN PROJECT - WAREHOUSE MANAGEMENT SYSTEM**
+  👉 [Link](https://github.com/Quang-Dai-Ha/warehouse-DB-design)
+
+---
+
+## 📫 Contact
+- 📧 Email: daiha.work@gmail.com  
+- 💼 LinkedIn: [Link](https://www.linkedin.com/in/quang-%C4%91%E1%BA%A1i-h%C3%A0-76639735b/)
