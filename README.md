@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Dai  
-This is my repository hub. Feel free to explore and contact me!
+This is my repository hub. Feel free to explore!
 
 ---
 
